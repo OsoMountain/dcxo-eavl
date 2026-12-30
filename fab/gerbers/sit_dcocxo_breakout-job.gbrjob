@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.9-10.0.9~ubuntu24.04.1"
     },
-    "CreationDate": "2026-12-30T07:21:53-07:00"
+    "CreationDate": "2026-12-30T07:35:43-07:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "sit_dcocxo_breakout",
       "GUID": "7369745f-6463-46f6-9378-6f5f62726561",
-      "Revision": "rev?"
+      "Revision": "A"
     },
     "Size": {
       "X": 100.1,

@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "SiTime I2C DCOCXO / DCTCXO breakout")
-		(rev "K")
+		(rev "A")
 		(comment 1 "+5 dBm 50R square outputs, hand / hot plate assembly")
 	)
 	(lib_symbols

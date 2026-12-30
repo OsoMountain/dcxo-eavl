@@ -7,6 +7,10 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "SiTime I2C DCOCXO / DCTCXO breakout")
+		(rev "A")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -666,7 +670,7 @@
 			)
 		)
 		(property "Value" "5V / I2C / SPI"
-			(at 0 15.08 0)
+			(at -2.6 6.4 90)
 			(layer "F.Fab")
 			(uuid "822ddfe4-5df8-4178-8487-f746014fa330")
 			(effects
@@ -9078,18 +9082,6 @@
 			(justify left)
 		)
 	)
-	(gr_text "LEVEL OPTIONS: SEE BACK"
-		(at 171 150.2 0)
-		(layer "F.SilkS")
-		(uuid "b73b6e8f-0c83-4a45-8e23-70a63795d01d")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
 	(gr_text "5V"
 		(at 105.7 124 0)
 		(layer "F.SilkS")
@@ -9282,8 +9274,8 @@
 			(justify left)
 		)
 	)
-	(gr_text "OUT2 +5dBm"
-		(at 183.4 124.4 0)
+	(gr_text "OUT2"
+		(at 190 125.6 0)
 		(layer "F.SilkS")
 		(uuid "105ab1b6-6fe9-4cee-8c14-d1d491d7fcf4")
 		(effects
@@ -9294,8 +9286,8 @@
 			(justify left)
 		)
 	)
-	(gr_text "OUT1 +5dBm"
-		(at 183.4 139.38 0)
+	(gr_text "OUT1"
+		(at 190 146 0)
 		(layer "F.SilkS")
 		(uuid "b2b4c930-c365-4f07-85ee-6835dbf05c4f")
 		(effects
@@ -9306,7 +9298,33 @@
 			(justify left)
 		)
 	)
-	(gr_text "SiTime DCOCXO / DCTCXO BREAKOUT  rev K"
+	(gr_text "LEVEL OPTIONS:"
+		(at 182.8 135.1 0)
+		(layer "F.SilkS")
+		(uuid "b73b6e8f-0c83-4a45-8e23-70a63795d01d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "SEE BACK SIDE"
+		(at 182.8 137.1 0)
+		(layer "F.SilkS")
+		(uuid "f9aa5954-86ee-4dda-9fa6-5996b66488d4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "SiTime DCOCXO / DCTCXO BREAKOUT  rev A"
 		(at 152.5 102.3 0)
 		(layer "F.SilkS")
 		(uuid "098dfa99-865e-46aa-be9a-4e1e0d3d5716")
@@ -9678,18 +9696,6 @@
 			(justify right mirror)
 		)
 	)
-	(gr_text "LOGIC 3.3V"
-		(at 105.7 138.5 0)
-		(layer "B.SilkS")
-		(uuid "74a5450f-82a9-40ed-905d-bd3f453d3a16")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify right mirror)
-		)
-	)
 	(gr_text "+5V IN"
 		(at 107.5 112.5 0)
 		(layer "B.SilkS")
@@ -9750,8 +9756,20 @@
 			(justify right mirror)
 		)
 	)
-	(gr_text "SiTime DCOCXO / DCTCXO BREAKOUT  rev K"
-		(at 171 102 0)
+	(gr_text "LOGIC 3.3V"
+		(at 101.6 137.2 90)
+		(layer "B.SilkS")
+		(uuid "74a5450f-82a9-40ed-905d-bd3f453d3a16")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right mirror)
+		)
+	)
+	(gr_text "SiTime DCOCXO / DCTCXO BREAKOUT"
+		(at 171.6 105.4 0)
 		(layer "B.SilkS")
 		(uuid "1689da23-2263-4c32-81f1-6ee007ade0cc")
 		(effects
@@ -9760,6 +9778,19 @@
 				(thickness 0.15)
 			)
 			(justify mirror)
+		)
+	)
+	(gr_text "OMD-J0108A"
+		(at 186.4 103.4 0)
+		(layer "B.SilkS" knockout)
+		(uuid "24452148-fb82-4786-8ce9-a335f950e75b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom mirror)
 		)
 	)
 	(segment

@@ -2,11 +2,11 @@
 
 A breakout board for SiTime's I2C-trimmed MEMS oscillators. It takes a 10 MHz LVCMOS oscillator and gives a buffered 50 Ω output at about +5 dBm, for use as a reference for SDRs and GNSS receivers.
 
-![Rev K assembly, rendered in KiCad](docs/board.png)
+![Rev A assembly, rendered in KiCad](docs/board.png)
 
-*Rev K, default build, rendered in KiCad. The oscillator at Y3 has no 3D model, so only its pads show.*
+*Rev A, default build, rendered in KiCad. The oscillator at Y3 has no 3D model, so only its pads show.*
 
-> **Status:** rev K has not been built or measured yet. Output levels and temperatures are calculated.
+> **Status:** rev A has not been built or measured yet. Output levels and temperatures are calculated.
 
 ## Features
 
